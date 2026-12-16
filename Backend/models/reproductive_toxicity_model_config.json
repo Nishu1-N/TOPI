@@ -1,0 +1,65 @@
+{
+  "endpoint": "Reproductive toxicity",
+  "model_type": "Calibrated(RandomForestClassifier_leaf1, sigmoid)",
+  "base_estimator": "RandomForestClassifier_leaf1",
+  "base_params": {
+    "n_estimators": 500,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1,
+    "class_weight": "balanced_subsample"
+  },
+  "calibration_method": "sigmoid (Platt scaling via 5-fold StratifiedGroupKFold)",
+  "decision_threshold": 0.4,
+  "oof_calibrated_roc_auc": 0.7065,
+  "oof_calibrated_pr_auc": 0.5855,
+  "oof_calibrated_brier": 0.205,
+  "oof_threshold_metrics": {
+    "balanced_accuracy": 0.6596,
+    "f1": 0.5825,
+    "recall": 0.6176
+  },
+  "candidate_comparison": [
+    {
+      "candidate": "RandomForestClassifier",
+      "cv_roc_auc": 0.7093,
+      "cv_pr_auc": 0.5892,
+      "rank_score": 0.6492
+    },
+    {
+      "candidate": "ExtraTreesClassifier",
+      "cv_roc_auc": 0.7196,
+      "cv_pr_auc": 0.5954,
+      "rank_score": 0.6575
+    },
+    {
+      "candidate": "XGBClassifier",
+      "cv_roc_auc": 0.6828,
+      "cv_pr_auc": 0.5613,
+      "rank_score": 0.6221
+    },
+    {
+      "candidate": "LogisticRegression_L2",
+      "cv_roc_auc": 0.6667,
+      "cv_pr_auc": 0.5427,
+      "rank_score": 0.6047
+    },
+    {
+      "candidate": "RandomForestClassifier_leaf1",
+      "cv_roc_auc": 0.7157,
+      "cv_pr_auc": 0.5999,
+      "rank_score": 0.6578
+    },
+    {
+      "candidate": "SVC_RBF",
+      "cv_roc_auc": 0.708,
+      "cv_pr_auc": 0.5729,
+      "rank_score": 0.6404
+    }
+  ],
+  "training_rows": 913,
+  "training_positive": 340,
+  "training_negative": 573,
+  "feature_count": 2224,
+  "training_data": "merged_reproductive_toxicity_train.csv",
+  "test_data_used_for_training": false
+}

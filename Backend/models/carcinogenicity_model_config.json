@@ -1,0 +1,65 @@
+{
+  "endpoint": "Carcinogenicity",
+  "model_type": "Calibrated(ExtraTreesClassifier, sigmoid)",
+  "base_estimator": "ExtraTreesClassifier",
+  "base_params": {
+    "n_estimators": 500,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "class_weight": "balanced"
+  },
+  "calibration_method": "sigmoid (Platt scaling via 5-fold StratifiedGroupKFold)",
+  "decision_threshold": 0.39,
+  "oof_calibrated_roc_auc": 0.7482,
+  "oof_calibrated_pr_auc": 0.6925,
+  "oof_calibrated_brier": 0.201,
+  "oof_threshold_metrics": {
+    "balanced_accuracy": 0.6834,
+    "f1": 0.6673,
+    "recall": 0.7616
+  },
+  "candidate_comparison": [
+    {
+      "candidate": "RandomForestClassifier",
+      "cv_roc_auc": 0.7522,
+      "cv_pr_auc": 0.7077,
+      "rank_score": 0.73
+    },
+    {
+      "candidate": "ExtraTreesClassifier",
+      "cv_roc_auc": 0.7541,
+      "cv_pr_auc": 0.7107,
+      "rank_score": 0.7324
+    },
+    {
+      "candidate": "XGBClassifier",
+      "cv_roc_auc": 0.7331,
+      "cv_pr_auc": 0.6817,
+      "rank_score": 0.7074
+    },
+    {
+      "candidate": "LogisticRegression_L2",
+      "cv_roc_auc": 0.7329,
+      "cv_pr_auc": 0.6746,
+      "rank_score": 0.7037
+    },
+    {
+      "candidate": "RandomForestClassifier_leaf1",
+      "cv_roc_auc": 0.7482,
+      "cv_pr_auc": 0.7022,
+      "rank_score": 0.7252
+    },
+    {
+      "candidate": "SVC_RBF",
+      "cv_roc_auc": 0.7448,
+      "cv_pr_auc": 0.6753,
+      "rank_score": 0.71
+    }
+  ],
+  "training_rows": 1002,
+  "training_positive": 432,
+  "training_negative": 570,
+  "feature_count": 2224,
+  "training_data": "merged_carcinogenicity_train.csv",
+  "test_data_used_for_training": false
+}

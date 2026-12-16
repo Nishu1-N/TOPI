@@ -1,0 +1,1203 @@
+{
+  "salt_standardization_parity_pass": true,
+  "reference_compounds": [
+    {
+      "name": "Water",
+      "category": "Inorganic / minimal solvent (low toxicity under ordinary exposure)",
+      "input_smiles": "O",
+      "standardized_smiles": "O",
+      "molecular_formula": "H2O",
+      "is_evaluable": false,
+      "domain_status": "Out-of-Domain",
+      "in_training_dataset": false,
+      "closest_training_similarity": 0.0,
+      "hazard_notices": [
+        "Inorganic or Minimal-Atom Species Outside QSAR Domain"
+      ],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": null
+        }
+      },
+      "reference": "Non-toxic under ordinary exposure; outside organic QSAR domain (no carbon, 1 heavy atom)."
+    },
+    {
+      "name": "Sulfuric acid",
+      "category": "Inorganic mineral acid (severe acute corrosivity)",
+      "input_smiles": "OS(=O)(=O)O",
+      "standardized_smiles": "O=S(=O)(O)O",
+      "molecular_formula": "H2O4S",
+      "is_evaluable": false,
+      "domain_status": "Out-of-Domain",
+      "in_training_dataset": false,
+      "closest_training_similarity": 0.0,
+      "hazard_notices": [
+        "Potential Acute Corrosivity / Strong Acid Hazard (Outside Model Scope)",
+        "Inorganic or Minimal-Atom Species Outside QSAR Domain"
+      ],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": null
+        }
+      },
+      "reference": "Severe corrosive hazard (H314); outside organic systemic QSAR domain and corrosivity not modeled."
+    },
+    {
+      "name": "Hydrochloric acid",
+      "category": "Inorganic binary acid (acute corrosivity)",
+      "input_smiles": "Cl",
+      "standardized_smiles": "Cl",
+      "molecular_formula": "HCl",
+      "is_evaluable": false,
+      "domain_status": "Out-of-Domain",
+      "in_training_dataset": false,
+      "closest_training_similarity": 0.0,
+      "hazard_notices": [
+        "Potential Acute Corrosivity / Strong Acid Hazard (Outside Model Scope)",
+        "Inorganic or Minimal-Atom Species Outside QSAR Domain"
+      ],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": null
+        }
+      },
+      "reference": "Corrosive strong mineral acid; outside organic QSAR domain."
+    },
+    {
+      "name": "Sodium chloride",
+      "category": "Inorganic electrolyte salt",
+      "input_smiles": "[Na+].[Cl-]",
+      "standardized_smiles": "[Cl-].[Na+]",
+      "molecular_formula": "ClNa",
+      "is_evaluable": false,
+      "domain_status": "Out-of-Domain",
+      "in_training_dataset": false,
+      "closest_training_similarity": 0.0,
+      "hazard_notices": [
+        "Metal / Metalloid Species Outside Organic QSAR Domain"
+      ],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": null
+        }
+      },
+      "reference": "Inorganic salt; outside organic QSAR domain."
+    },
+    {
+      "name": "Arsenic trioxide",
+      "category": "Inorganic metalloid carcinogen (IARC Group 1)",
+      "input_smiles": "[As+3].[As+3].[O-2].[O-2].[O-2]",
+      "standardized_smiles": "[As+3].[As+3].[O-2].[O-2].[O-2]",
+      "molecular_formula": "As2O3",
+      "is_evaluable": false,
+      "domain_status": "Out-of-Domain",
+      "in_training_dataset": false,
+      "closest_training_similarity": 0.0,
+      "hazard_notices": [
+        "Metal / Metalloid Species Outside Organic QSAR Domain"
+      ],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Not Evaluable (Out-of-Domain)",
+          "predicted_class": null,
+          "score_percent": null,
+          "threshold_percent": null
+        }
+      },
+      "reference": "IARC Group 1 inorganic carcinogen; outside organic small-molecule QSAR domain."
+    },
+    {
+      "name": "Ethanol",
+      "category": "Organic solvent / alcohol",
+      "input_smiles": "CCO",
+      "standardized_smiles": "CCO",
+      "molecular_formula": "C2H6O",
+      "is_evaluable": true,
+      "domain_status": "In-Domain",
+      "in_training_dataset": true,
+      "closest_training_similarity": 1.0,
+      "hazard_notices": [],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 4.94,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 12.63,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 21.22,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 71.7,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 13.85,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 14.94,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 17.01,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Negative \u2014 Ames mutagenicity not predicted",
+          "predicted_class": 0,
+          "score_percent": 14.06,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "DILIst=1 (dose-dependent liver injury at chronic high intake), IARC Group 1 (alcoholic beverages), Ames-negative."
+    },
+    {
+      "name": "Glucose",
+      "category": "Endogenous monosaccharide",
+      "input_smiles": "OCC1OC(O)C(O)C(O)C1O",
+      "standardized_smiles": "OCC1OC(O)C(O)C(O)C1O",
+      "molecular_formula": "C6H12O6",
+      "is_evaluable": true,
+      "domain_status": "Boundary of Applicability Domain",
+      "in_training_dataset": false,
+      "closest_training_similarity": 0.6522,
+      "hazard_notices": [],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 33.53,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 19.35,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 63.62,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 47.08,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 21.53,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 59.97,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 16.39,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Negative \u2014 Ames mutagenicity not predicted",
+          "predicted_class": 0,
+          "score_percent": 26.53,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "Endogenous carbohydrate; non-carcinogenic, non-mutagenic dietary control."
+    },
+    {
+      "name": "Caffeine",
+      "category": "Dietary methylxanthine / CNS stimulant",
+      "input_smiles": "Cn1cnc2c1c(=O)n(C)c(=O)n2C",
+      "standardized_smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+      "molecular_formula": "C8H10N4O2",
+      "is_evaluable": true,
+      "domain_status": "In-Domain",
+      "in_training_dataset": true,
+      "closest_training_similarity": 1.0,
+      "hazard_notices": [],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 27.73,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 70.35,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 46.48,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 48.36,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 50.1,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 68.85,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 38.35,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Negative \u2014 Ames mutagenicity not predicted",
+          "predicted_class": 0,
+          "score_percent": 26.27,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "FDA DILIst=0 (non-DILI), IARC Group 3 (not classifiable as carcinogenic), Ames-negative."
+    },
+    {
+      "name": "Caffeine citrate (salt parity test)",
+      "category": "Salt form of Caffeine",
+      "input_smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C.O=C(O)CC(O)(C(=O)O)CC(=O)O",
+      "standardized_smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+      "molecular_formula": "C8H10N4O2",
+      "is_evaluable": true,
+      "domain_status": "In-Domain",
+      "in_training_dataset": true,
+      "closest_training_similarity": 1.0,
+      "hazard_notices": [
+        "Salt / Counterion Standardized to Organic Parent"
+      ],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 27.73,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 70.35,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 46.48,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 48.36,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 50.1,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 68.85,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 38.35,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Negative \u2014 Ames mutagenicity not predicted",
+          "predicted_class": 0,
+          "score_percent": 26.27,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "Should standardize to the exact same parent structure and predictions as Caffeine."
+    },
+    {
+      "name": "Aspirin",
+      "category": "NSAID therapeutic",
+      "input_smiles": "CC(=O)Oc1ccccc1C(=O)O",
+      "standardized_smiles": "CC(=O)Oc1ccccc1C(=O)O",
+      "molecular_formula": "C9H8O4",
+      "is_evaluable": true,
+      "domain_status": "In-Domain",
+      "in_training_dataset": true,
+      "closest_training_similarity": 1.0,
+      "hazard_notices": [],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 6.23,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 16.5,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 56.71,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 83.04,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 32.09,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 42.22,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 8.19,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Negative \u2014 Ames mutagenicity not predicted",
+          "predicted_class": 0,
+          "score_percent": 5.95,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "Non-carcinogenic, Ames-negative; FDA DILIst=1 (dose/Reye's concern)."
+    },
+    {
+      "name": "Acetaminophen",
+      "category": "Analgesic (classic dose-dependent hepatotoxin)",
+      "input_smiles": "CC(=O)Nc1ccc(O)cc1",
+      "standardized_smiles": "CC(=O)Nc1ccc(O)cc1",
+      "molecular_formula": "C8H9NO2",
+      "is_evaluable": true,
+      "domain_status": "In-Domain",
+      "in_training_dataset": true,
+      "closest_training_similarity": 1.0,
+      "hazard_notices": [],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 6.14,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 14.2,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 43.16,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 77.34,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 32.02,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 44.29,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 9.68,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Negative \u2014 Ames mutagenicity not predicted",
+          "predicted_class": 0,
+          "score_percent": 21.33,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "FDA DILIst=1 (classic hepatotoxin in overdose), Ames-negative."
+    },
+    {
+      "name": "Isoniazid",
+      "category": "Antitubercular (classic clinical DILI)",
+      "input_smiles": "NNC(=O)c1ccncc1",
+      "standardized_smiles": "NNC(=O)c1ccncc1",
+      "molecular_formula": "C6H7N3O",
+      "is_evaluable": true,
+      "domain_status": "In-Domain",
+      "in_training_dataset": true,
+      "closest_training_similarity": 1.0,
+      "hazard_notices": [],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 18.68,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 48.52,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 66.62,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 76.86,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 50.49,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 66.22,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 16.3,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Negative \u2014 Ames mutagenicity not predicted",
+          "predicted_class": 0,
+          "score_percent": 37.48,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "FDA DILIst=1 (clinical hepatotoxicity); peripheral neurotoxicity also documented."
+    },
+    {
+      "name": "Valproic acid",
+      "category": "Anticonvulsant (teratogen & hepatotoxin)",
+      "input_smiles": "CCCC(CCC)C(=O)O",
+      "standardized_smiles": "CCCC(CCC)C(=O)O",
+      "molecular_formula": "C8H16O2",
+      "is_evaluable": true,
+      "domain_status": "In-Domain",
+      "in_training_dataset": true,
+      "closest_training_similarity": 1.0,
+      "hazard_notices": [],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 5.94,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 16.46,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 18.85,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 69.25,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 23.78,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 25.66,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 8.02,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Negative \u2014 Ames mutagenicity not predicted",
+          "predicted_class": 0,
+          "score_percent": 4.04,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "FDA DILIst=1 (hepatotoxicity), established human teratogen/developmental toxicant, Ames-negative."
+    },
+    {
+      "name": "Benzene",
+      "category": "Aromatic hydrocarbon (IARC Group 1 carcinogen)",
+      "input_smiles": "c1ccccc1",
+      "standardized_smiles": "c1ccccc1",
+      "molecular_formula": "C6H6",
+      "is_evaluable": true,
+      "domain_status": "In-Domain",
+      "in_training_dataset": true,
+      "closest_training_similarity": 1.0,
+      "hazard_notices": [],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 5.61,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 8.03,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 14.43,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 67.57,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 10.35,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 12.88,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 6.67,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Negative \u2014 Ames mutagenicity not predicted",
+          "predicted_class": 0,
+          "score_percent": 7.6,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "IARC Group 1 leukemogen; classically Ames-negative (requires mammalian metabolic activation); note merged dataset label limitation."
+    },
+    {
+      "name": "2-Naphthylamine",
+      "category": "Aromatic amine (IARC Group 1 bladder carcinogen)",
+      "input_smiles": "Nc1ccc2ccccc2c1",
+      "standardized_smiles": "Nc1ccc2ccccc2c1",
+      "molecular_formula": "C10H9N",
+      "is_evaluable": true,
+      "domain_status": "Boundary of Applicability Domain",
+      "in_training_dataset": false,
+      "closest_training_similarity": 0.45,
+      "hazard_notices": [],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 9.56,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 10.61,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 17.95,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 77.11,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 19.2,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 23.93,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 12.54,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Positive \u2014 Ames mutagenicity predicted",
+          "predicted_class": 1,
+          "score_percent": 91.75,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "IARC Group 1 human bladder carcinogen, Ames-positive."
+    },
+    {
+      "name": "Benzo[a]pyrene",
+      "category": "PAH (IARC Group 1 carcinogen & mutagen)",
+      "input_smiles": "c1ccc2c(c1)cc1ccc3cccc4ccc2c1c34",
+      "standardized_smiles": "c1ccc2c(c1)cc1ccc3cccc4ccc2c1c34",
+      "molecular_formula": "C20H12",
+      "is_evaluable": true,
+      "domain_status": "In-Domain",
+      "in_training_dataset": true,
+      "closest_training_similarity": 1.0,
+      "hazard_notices": [],
+      "endpoints": {
+        "carcinogenicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 6.49,
+          "threshold_percent": 22.0
+        },
+        "cardiotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 11.9,
+          "threshold_percent": 46.0
+        },
+        "developmental_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 15.53,
+          "threshold_percent": 38.0
+        },
+        "hepatotoxicity": {
+          "prediction": "Positive",
+          "predicted_class": 1,
+          "score_percent": 78.66,
+          "threshold_percent": 55.0
+        },
+        "nephrotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 16.95,
+          "threshold_percent": 39.0
+        },
+        "neurotoxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 16.11,
+          "threshold_percent": 51.0
+        },
+        "reproductive_toxicity": {
+          "prediction": "Negative",
+          "predicted_class": 0,
+          "score_percent": 12.25,
+          "threshold_percent": 27.0
+        },
+        "ames_mutagenicity": {
+          "prediction": "Positive \u2014 Ames mutagenicity predicted",
+          "predicted_class": 1,
+          "score_percent": 97.86,
+          "threshold_percent": 43.0
+        }
+      },
+      "reference": "IARC Group 1 carcinogen, Ames-positive."
+    }
+  ],
+  "toip_held_out_test_evaluation": [
+    {
+      "endpoint": "Carcinogenicity",
+      "model_type": "ExtraTreesClassifier",
+      "threshold": 0.22,
+      "test_molecules": 306,
+      "negative_count": 250,
+      "positive_count": 56,
+      "accuracy": 0.6863,
+      "balanced_accuracy": 0.6971,
+      "precision": 0.3333,
+      "recall": 0.7143,
+      "f1": 0.4545,
+      "roc_auc": 0.7554,
+      "average_precision": 0.4214,
+      "mcc": 0.3123,
+      "brier_score": 0.1305,
+      "true_negative": 170,
+      "false_positive": 80,
+      "false_negative": 16,
+      "true_positive": 40
+    },
+    {
+      "endpoint": "Cardiotoxicity",
+      "model_type": "SVC_RBF",
+      "threshold": 0.46,
+      "test_molecules": 298,
+      "negative_count": 147,
+      "positive_count": 151,
+      "accuracy": 0.7383,
+      "balanced_accuracy": 0.7375,
+      "precision": 0.7186,
+      "recall": 0.7947,
+      "f1": 0.7547,
+      "roc_auc": 0.8098,
+      "average_precision": 0.8083,
+      "mcc": 0.4784,
+      "brier_score": 0.1804,
+      "true_negative": 100,
+      "false_positive": 47,
+      "false_negative": 31,
+      "true_positive": 120
+    },
+    {
+      "endpoint": "Developmental toxicity",
+      "model_type": "XGBClassifier",
+      "threshold": 0.38,
+      "test_molecules": 297,
+      "negative_count": 162,
+      "positive_count": 135,
+      "accuracy": 0.697,
+      "balanced_accuracy": 0.7099,
+      "precision": 0.6216,
+      "recall": 0.8519,
+      "f1": 0.7188,
+      "roc_auc": 0.7709,
+      "average_precision": 0.7032,
+      "mcc": 0.4312,
+      "brier_score": 0.1964,
+      "true_negative": 92,
+      "false_positive": 70,
+      "false_negative": 20,
+      "true_positive": 115
+    },
+    {
+      "endpoint": "Hepatotoxicity",
+      "model_type": "RandomForestClassifier",
+      "threshold": 0.55,
+      "test_molecules": 217,
+      "negative_count": 78,
+      "positive_count": 139,
+      "accuracy": 0.7143,
+      "balanced_accuracy": 0.6532,
+      "precision": 0.7333,
+      "recall": 0.8705,
+      "f1": 0.7961,
+      "roc_auc": 0.7285,
+      "average_precision": 0.8189,
+      "mcc": 0.3444,
+      "brier_score": 0.2006,
+      "true_negative": 34,
+      "false_positive": 44,
+      "false_negative": 18,
+      "true_positive": 121
+    },
+    {
+      "endpoint": "Nephrotoxicity",
+      "model_type": "SVC_RBF",
+      "threshold": 0.39,
+      "test_molecules": 315,
+      "negative_count": 175,
+      "positive_count": 140,
+      "accuracy": 0.6667,
+      "balanced_accuracy": 0.6886,
+      "precision": 0.5822,
+      "recall": 0.8857,
+      "f1": 0.7025,
+      "roc_auc": 0.7547,
+      "average_precision": 0.6521,
+      "mcc": 0.4005,
+      "brier_score": 0.2005,
+      "true_negative": 86,
+      "false_positive": 89,
+      "false_negative": 16,
+      "true_positive": 124
+    },
+    {
+      "endpoint": "Neurotoxicity",
+      "model_type": "RandomForestClassifier",
+      "threshold": 0.51,
+      "test_molecules": 318,
+      "negative_count": 106,
+      "positive_count": 212,
+      "accuracy": 0.7704,
+      "balanced_accuracy": 0.7311,
+      "precision": 0.8145,
+      "recall": 0.8491,
+      "f1": 0.8314,
+      "roc_auc": 0.7849,
+      "average_precision": 0.8429,
+      "mcc": 0.4733,
+      "brier_score": 0.1661,
+      "true_negative": 65,
+      "false_positive": 41,
+      "false_negative": 32,
+      "true_positive": 180
+    },
+    {
+      "endpoint": "Reproductive toxicity",
+      "model_type": "RandomForestClassifier",
+      "threshold": 0.27,
+      "test_molecules": 294,
+      "negative_count": 178,
+      "positive_count": 116,
+      "accuracy": 0.7041,
+      "balanced_accuracy": 0.7406,
+      "precision": 0.5792,
+      "recall": 0.9138,
+      "f1": 0.709,
+      "roc_auc": 0.8177,
+      "average_precision": 0.7219,
+      "mcc": 0.4852,
+      "brier_score": 0.1726,
+      "true_negative": 101,
+      "false_positive": 77,
+      "false_negative": 10,
+      "true_positive": 106
+    }
+  ],
+  "ames_held_out_test_evaluation": {
+    "endpoint": "Ames bacterial mutagenicity",
+    "selected_model": "SVM_RBF",
+    "decision_threshold": 0.43,
+    "test_molecules": 1131,
+    "negative_count": 516,
+    "positive_count": 615,
+    "accuracy": 0.8046,
+    "balanced_accuracy": 0.7977,
+    "precision": 0.788,
+    "recall": 0.8764,
+    "f1": 0.8299,
+    "roc_auc": 0.8712,
+    "average_precision": 0.8783,
+    "mcc": 0.6066,
+    "brier_score": 0.1411,
+    "confusion_matrix": [
+      [
+        371,
+        145
+      ],
+      [
+        76,
+        539
+      ]
+    ]
+  }
+}

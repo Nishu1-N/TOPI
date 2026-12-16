@@ -1,0 +1,45 @@
+{
+  "ld50": {
+    "audit": {
+      "raw_rows": 7385,
+      "excluded_invalid_smiles": 0,
+      "excluded_non_organic": 0,
+      "unique_organic_molecules": 7342
+    },
+    "split": {
+      "prefix": "ld50",
+      "target_col": "pLD50",
+      "total_molecules": 7342,
+      "train_molecules": 5900,
+      "test_molecules": 1442,
+      "test_fraction": 0.1964,
+      "scaffold_overlap": 0,
+      "target_min": -0.343,
+      "target_max": 10.207,
+      "target_mean": 2.5428,
+      "target_std": 0.9584
+    }
+  },
+  "noael": {
+    "audit": {
+      "efsa_study_rows_used": 3189,
+      "toxrefdb_study_rows_used": 956,
+      "excluded_invalid_smiles": 14,
+      "excluded_non_organic": 70,
+      "unique_organic_molecules": 1231
+    },
+    "split": {
+      "prefix": "noael",
+      "target_col": "log10_NOAEL",
+      "total_molecules": 1231,
+      "train_molecules": 981,
+      "test_molecules": 250,
+      "test_fraction": 0.2031,
+      "scaffold_overlap": 0,
+      "target_min": -2.301,
+      "target_max": 4.0342,
+      "target_mean": 1.1966,
+      "target_std": 1.1107
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "split_type": "Bemis-Murcko scaffold group split",
+  "random_state": 42,
+  "requested_test_fraction": 0.2,
+  "train_size": 4281,
+  "test_size": 2224,
+  "unique_scaffolds": 2657,
+  "shared_scaffolds": 0,
+  "train_positive_rate": 0.559915907498248,
+  "test_positive_rate": 0.4941546762589928
+}

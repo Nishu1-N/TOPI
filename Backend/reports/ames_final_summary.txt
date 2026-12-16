@@ -1,0 +1,9 @@
+Final records: 6490
+Invalid SMILES excluded: 6
+Non-organic/metal excluded: 11
+Conflicting parent structures excluded: 0
+Unique structures: 6490
+Ames-negative (0): 3004
+Ames-positive (1): 3486
+Train split: 5359
+Test split: 1131

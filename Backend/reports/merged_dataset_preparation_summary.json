@@ -1,0 +1,97 @@
+{
+  "conflict_pairs": 49,
+  "endpoint_results": {
+    "Carcinogenicity": {
+      "rows_input": 1320,
+      "invalid_smiles_excluded": 12,
+      "non_organic_excluded": 3,
+      "conflicting_structures_excluded": 24,
+      "rows_saved": 1222,
+      "negative_labels": 699,
+      "positive_labels": 523,
+      "positive_rate": 0.428,
+      "unique_structures_saved": 1222,
+      "output_file": "data\\merged_carcinogenicity_model_ready.csv",
+      "dataset_source": "CPDB/TOXRIC Carcinogenicity + Lagunin Carcinogens + GRAS safe anchors"
+    },
+    "Cardiotoxicity": {
+      "rows_input": 28744,
+      "invalid_smiles_excluded": 0,
+      "non_organic_excluded": 4,
+      "conflicting_structures_excluded": 6,
+      "rows_saved": 28652,
+      "negative_labels": 14985,
+      "positive_labels": 13667,
+      "positive_rate": 0.477,
+      "unique_structures_saved": 28652,
+      "output_file": "data\\merged_cardiotoxicity_model_ready.csv",
+      "dataset_source": "hERG Central (all positives + 15,000 stratified negatives)"
+    },
+    "Developmental toxicity": {
+      "rows_input": 526,
+      "invalid_smiles_excluded": 0,
+      "non_organic_excluded": 19,
+      "conflicting_structures_excluded": 1,
+      "rows_saved": 490,
+      "negative_labels": 178,
+      "positive_labels": 312,
+      "positive_rate": 0.6367,
+      "unique_structures_saved": 490,
+      "output_file": "data\\merged_developmental_toxicity_model_ready.csv",
+      "dataset_source": "NICEATM DART In Vivo (Developmental / Fetal) + GRAS safe anchors"
+    },
+    "Hepatotoxicity": {
+      "rows_input": 1906,
+      "invalid_smiles_excluded": 76,
+      "non_organic_excluded": 20,
+      "conflicting_structures_excluded": 1,
+      "rows_saved": 1316,
+      "negative_labels": 470,
+      "positive_labels": 846,
+      "positive_rate": 0.6429,
+      "unique_structures_saved": 1316,
+      "output_file": "data\\merged_hepatotoxicity_model_ready.csv",
+      "dataset_source": "FDA DILIrank + DILI_Goldstandard_1111 + GRAS safe anchors"
+    },
+    "Nephrotoxicity": {
+      "rows_input": 1094,
+      "invalid_smiles_excluded": 0,
+      "non_organic_excluded": 56,
+      "conflicting_structures_excluded": 4,
+      "rows_saved": 964,
+      "negative_labels": 580,
+      "positive_labels": 384,
+      "positive_rate": 0.3983,
+      "unique_structures_saved": 964,
+      "output_file": "data\\merged_nephrotoxicity_model_ready.csv",
+      "dataset_source": "FDA DIRIL (317) + UniTox Renal + GRAS safe anchors"
+    },
+    "Neurotoxicity": {
+      "rows_input": 5791,
+      "invalid_smiles_excluded": 1,
+      "non_organic_excluded": 34,
+      "conflicting_structures_excluded": 12,
+      "rows_saved": 5641,
+      "negative_labels": 3165,
+      "positive_labels": 2476,
+      "positive_rate": 0.4389,
+      "unique_structures_saved": 5641,
+      "output_file": "data\\merged_neurotoxicity_model_ready.csv",
+      "dataset_source": "Curated Neurotoxicity (CTD + Literature + EPA NEURO) + ATC non-neurotoxic drugs + GRAS safe anchors"
+    },
+    "Reproductive toxicity": {
+      "rows_input": 1335,
+      "invalid_smiles_excluded": 0,
+      "non_organic_excluded": 70,
+      "conflicting_structures_excluded": 7,
+      "rows_saved": 1140,
+      "negative_labels": 717,
+      "positive_labels": 423,
+      "positive_rate": 0.3711,
+      "unique_structures_saved": 1140,
+      "output_file": "data\\merged_reproductive_toxicity_model_ready.csv",
+      "dataset_source": "NICEATM DART In Vivo (Reproductive) + UniTox Infertility + GRAS safe anchors"
+    }
+  },
+  "policy": "All structures standardized via RDKit (salt/counterion stripping to organic parent, charge neutralization, canonicalization). Invalid SMILES, wildcard/non-organic/metal species, and parent structures with contradictory labels are excluded without altering labels. Each endpoint uses dedicated curated toxicology datasets plus verified GRAS safe anchors."
+}

@@ -1,0 +1,5 @@
+Total records: 6512
+Valid SMILES: 6506
+Invalid SMILES: 6
+Unique valid structures: 6505
+Validated dataset: C:\Users\nitin\Desktop\New folder\NISHANT\dataset\data\ames_genotoxicity_validated.csv

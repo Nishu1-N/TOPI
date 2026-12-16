@@ -1,0 +1,4 @@
+Total rows: 1746
+Valid SMILES: 1743
+Missing or invalid SMILES: 3
+Unique valid canonical structures: 1736

@@ -1,0 +1,8 @@
+endpoint,model_type,threshold,test_molecules,negative_count,positive_count,accuracy,balanced_accuracy,precision,recall,f1,roc_auc,average_precision,mcc,brier_score,true_negative,false_positive,false_negative,true_positive
+Carcinogenicity,ExtraTreesClassifier,0.39,220,129,91,0.7409,0.7499,0.6518,0.8022,0.7192,0.82,0.7859,0.4924,0.1688,90,39,18,73
+Cardiotoxicity,XGBClassifier,0.4,5745,2982,2763,0.816,0.8179,0.7764,0.8672,0.8193,0.897,0.8845,0.6371,0.1284,2292,690,367,2396
+Developmental toxicity,SVC_RBF,0.58,99,34,65,0.8283,0.7851,0.8333,0.9231,0.8759,0.8606,0.8921,0.6079,0.1426,22,12,5,60
+Hepatotoxicity,ExtraTreesClassifier,0.57,282,101,181,0.7234,0.6708,0.7488,0.8564,0.799,0.748,0.8201,0.3706,0.1874,49,52,26,155
+Nephrotoxicity,RandomForestClassifier_leaf1,0.4,188,110,78,0.6702,0.6585,0.6053,0.5897,0.5974,0.7235,0.6642,0.3183,0.209,80,30,32,46
+Neurotoxicity,RandomForestClassifier_leaf1,0.39,1128,629,499,0.7411,0.7528,0.6605,0.8537,0.7448,0.8355,0.8048,0.5074,0.1658,410,219,73,426
+Reproductive toxicity,RandomForestClassifier_leaf1,0.4,227,144,83,0.7181,0.7114,0.6,0.6867,0.6404,0.7562,0.6094,0.4128,0.1911,106,38,26,57

@@ -1,0 +1,8 @@
+endpoint,selected_model,decision_threshold,oof_roc_auc,oof_pr_auc,oof_brier,training_rows,feature_count,model_file
+Carcinogenicity,ExtraTreesClassifier,0.39,0.7482,0.6925,0.201,1002,2224,carcinogenicity_model.joblib
+Cardiotoxicity,XGBClassifier,0.4,0.8856,0.8749,0.136,22907,2224,cardiotoxicity_model.joblib
+Developmental toxicity,SVC_RBF,0.58,0.7539,0.8324,0.1929,391,2224,developmental_toxicity_model.joblib
+Hepatotoxicity,ExtraTreesClassifier,0.57,0.73,0.7992,0.1958,1034,2224,hepatotoxicity_model.joblib
+Nephrotoxicity,RandomForestClassifier_leaf1,0.4,0.716,0.652,0.2035,776,2224,nephrotoxicity_model.joblib
+Neurotoxicity,RandomForestClassifier_leaf1,0.39,0.808,0.7689,0.177,4513,2224,neurotoxicity_model.joblib
+Reproductive toxicity,RandomForestClassifier_leaf1,0.4,0.7065,0.5855,0.205,913,2224,reproductive_toxicity_model.joblib

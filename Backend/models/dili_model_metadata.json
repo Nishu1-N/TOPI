@@ -1,0 +1,17 @@
+{
+  "endpoint": "Drug-induced liver injury (DILI)",
+  "model": "RandomForestClassifier",
+  "n_estimators": 400,
+  "max_features": "sqrt",
+  "max_depth": null,
+  "min_samples_leaf": 2,
+  "class_weight": "balanced",
+  "training_rows": 888,
+  "feature_count": 2057,
+  "positive_label": 1,
+  "negative_label": 0,
+  "test_evaluated": false,
+  "selection_method": "5-fold stratified CV on training set",
+  "cv_mean_roc_auc": 0.687642,
+  "cv_std_roc_auc": 0.015183
+}

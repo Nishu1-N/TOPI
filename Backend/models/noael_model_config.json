@@ -1,0 +1,70 @@
+{
+  "endpoint": "noael",
+  "description": "Repeated-Dose Oral NOAEL (log10 mg/kg bw/day, EFSA OpenFoodTox + EPA ToxRefDB)",
+  "target_col": "log10_NOAEL",
+  "selected_model": "ExtraTreesRegressor",
+  "feature_count": 2224,
+  "training_molecules": 981,
+  "test_molecules": 250,
+  "oof_metrics": {
+    "mae": 0.6153,
+    "rmse": 0.8009,
+    "r2": 0.4453,
+    "spearman": 0.653,
+    "pearson": 0.681,
+    "within_0_5_log_fraction": 0.5046,
+    "within_1_0_log_fraction": 0.8328,
+    "candidate": "ExtraTreesRegressor"
+  },
+  "test_metrics": {
+    "mae": 0.7264,
+    "rmse": 0.9262,
+    "r2": 0.4414,
+    "spearman": 0.6844,
+    "pearson": 0.6887,
+    "within_0_5_log_fraction": 0.448,
+    "within_1_0_log_fraction": 0.72
+  },
+  "candidate_comparison": [
+    {
+      "mae": 0.6043,
+      "rmse": 0.8011,
+      "r2": 0.4451,
+      "spearman": 0.6335,
+      "pearson": 0.6715,
+      "within_0_5_log_fraction": 0.526,
+      "within_1_0_log_fraction": 0.8359,
+      "candidate": "XGBRegressor"
+    },
+    {
+      "mae": 0.6363,
+      "rmse": 0.8222,
+      "r2": 0.4154,
+      "spearman": 0.6454,
+      "pearson": 0.6699,
+      "within_0_5_log_fraction": 0.4781,
+      "within_1_0_log_fraction": 0.8073,
+      "candidate": "RandomForestRegressor"
+    },
+    {
+      "mae": 0.6153,
+      "rmse": 0.8009,
+      "r2": 0.4453,
+      "spearman": 0.653,
+      "pearson": 0.681,
+      "within_0_5_log_fraction": 0.5046,
+      "within_1_0_log_fraction": 0.8328,
+      "candidate": "ExtraTreesRegressor"
+    },
+    {
+      "mae": 0.6803,
+      "rmse": 0.8643,
+      "r2": 0.354,
+      "spearman": 0.5945,
+      "pearson": 0.6189,
+      "within_0_5_log_fraction": 0.4587,
+      "within_1_0_log_fraction": 0.7757,
+      "candidate": "SVR_RBF"
+    }
+  ]
+}

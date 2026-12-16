@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TOIP — Molecular Toxicity Prediction System</title>
+    <script>
+      // Clear any stale service workers from prior apps on localhost:5173
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function (regs) {
+          for (var i = 0; i < regs.length; i++) {
+            regs[i].unregister();
+          }
+        });
+      }
+    </script>
+  </head>
+  <body
+    style="background-color: #030917; color: #f1f5f9; margin: 0;"
+    class="bg-[#030917] text-slate-100 antialiased selection:bg-blue-500/30 selection:text-white"
+  >
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

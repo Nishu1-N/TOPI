@@ -1,0 +1,7 @@
+Candidate,Model,Mean_PR_AUC,Std_PR_AUC,Parameters,Training_Seconds
+3,Random Forest,0.8785758249767754,0.048337406842412604,"{""n_estimators"": 500, ""max_depth"": null, ""min_samples_leaf"": 1, ""max_features"": ""sqrt""}",25.77
+1,Random Forest,0.8758045302886744,0.04817583045433759,"{""n_estimators"": 300, ""max_depth"": null, ""min_samples_leaf"": 2, ""max_features"": ""sqrt""}",13.2
+2,Random Forest,0.8721705554080614,0.04767810165143332,"{""n_estimators"": 300, ""max_depth"": 30, ""min_samples_leaf"": 2, ""max_features"": ""sqrt""}",12.58
+5,XGBoost,0.8707633153674067,0.0541751996321165,"{""n_estimators"": 300, ""max_depth"": 6, ""learning_rate"": 0.05, ""subsample"": 0.8, ""colsample_bytree"": 0.8}",30.3
+6,XGBoost,0.8642361310714184,0.05037210410161987,"{""n_estimators"": 500, ""max_depth"": 4, ""learning_rate"": 0.03, ""subsample"": 0.8, ""colsample_bytree"": 0.8}",41.87
+4,XGBoost,0.8625769769047043,0.052364375595452727,"{""n_estimators"": 300, ""max_depth"": 4, ""learning_rate"": 0.05, ""subsample"": 0.8, ""colsample_bytree"": 0.8}",28.96

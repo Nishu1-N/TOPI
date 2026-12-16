@@ -1,0 +1,8 @@
+endpoint,total_molecules,train_molecules,test_molecules,train_positive,train_negative,test_positive,test_negative,unique_scaffolds,scaffold_overlap
+Carcinogenicity,1222,1002,220,432,570,91,129,726,0
+Cardiotoxicity,28652,22907,5745,10904,12003,2763,2982,17826,0
+Developmental toxicity,490,391,99,247,144,65,34,352,0
+Hepatotoxicity,1316,1034,282,665,369,181,101,905,0
+Nephrotoxicity,964,776,188,306,470,78,110,720,0
+Neurotoxicity,5641,4513,1128,1977,2536,499,629,3140,0
+Reproductive toxicity,1140,913,227,340,573,83,144,835,0

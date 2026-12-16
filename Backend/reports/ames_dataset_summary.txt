@@ -1,0 +1,5 @@
+Rows saved: 6512
+Unique CAS identifiers: 6512
+Negative labels (0): 3009
+Positive labels (1): 3503
+Output: C:\Users\nitin\Desktop\New folder\NISHANT\dataset\data\ames_genotoxicity_dataset.csv

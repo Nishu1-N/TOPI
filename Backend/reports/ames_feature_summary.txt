@@ -1,0 +1,8 @@
+AMES FEATURE GENERATION SUMMARY
+Input molecules: 6490
+Output rows: 6490
+Total feature columns excluding target/split: 2224
+Train rows: 5359
+Test rows: 1131
+Negative samples: 3004
+Positive samples: 3486

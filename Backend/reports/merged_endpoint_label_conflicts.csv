@@ -1,0 +1,50 @@
+connectivity_smiles,endpoint,records_in_group,labels,IDs,names
+CC(=O)C(N=Nc1ccc(Cl)cc1Cl)C(=O)Nc1ccc(-c2ccc(NC(=O)C(N=Nc3ccc(Cl)cc3Cl)C(C)=O)c(C)c2)cc1C,Carcinogenicity,2,"[0, 1]",TOX-86235;Drug_58,Drug_58
+CC(=O)OC1CCC2(C)C(=CCC3C4CCC(=O)C4(C)CCC32)C1,Carcinogenicity,2,"[0, 1]",TOX-81449;Drug_268,Dehydroepiandrosterone acetate;Drug_268
+CC(CCl)OC(C)CCl,Carcinogenicity,2,"[0, 1]",TOX-5631;Drug_1,Drug_1
+CC(N)(Cc1ccc(O)c(O)c1)C(=O)O,Carcinogenicity,2,"[0, 1]",TOX-3342;Drug_13,methyldopa;Drug_13
+CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,Carcinogenicity,2,"[0, 1]",TOX-82326;Drug_10,Drug_10
+CC1C(=O)OC2CCN3CC=C(COC(=O)C(C)(O)C1(C)O)C23,Carcinogenicity,2,"[0, 1]",TOX-83204;Drug_147,monocrotaline;Drug_147
+CC=C1CC(C)C(O)(CO)C(=O)OCC2=CCN3CCC(OC1=O)C23,Carcinogenicity,2,"[0, 1]",TOX-86221;Drug_173,RETRORSINE;Drug_173
+CCN(CC)CCCNC(=O)Cn1ncc(-c2ccccc2)c1-c1ccccc1,Carcinogenicity,2,"[0, 1]",TOX-86126;Drug_50,Ipazilide;Drug_50
+CN(C)CCOC(C)(c1ccccc1)c1ccccn1,Carcinogenicity,2,"[0, 1]",TOX-2338;Drug_216,doxylamine;Drug_216
+CN(C)c1ccc(N=NS(=O)(=O)O)cc1,Carcinogenicity,2,"[0, 1]",TOX-82887;Drug_38,Drug_38
+CN(N=O)C(=O)NC1C(O)OC(CO)C(O)C1O,Carcinogenicity,2,"[0, 1]",TOX-931;Drug_239,streptozocin;Drug_239
+CN1C2CCC1CC(NC(=O)c1cc(Cl)cc3c1OC(C)(C)C3)C2,Carcinogenicity,2,"[0, 1]",TOX-86237;Drug_60,ZATOSETRON;Drug_60
+CNCCc1ccc(OC(=O)C(C)C)c(OC(=O)C(C)C)c1,Carcinogenicity,2,"[0, 1]",TOX-52406;Drug_51,Ibopamine;Drug_51
+COc1ccc(C(=O)C(Br)=CC(=O)O)cc1,Carcinogenicity,3,"[0, 1]",TOX-81349;Drug_2;Drug_98,Drug_2;Drug_98
+Cc1c(N(C)CS(=O)(=O)O)c(=O)n(-c2ccccc2)n1C,Carcinogenicity,2,"[0, 1]",TOX-81253;Drug_39,metamizole(1-);Drug_39
+Cc1cc(C)cc(S(=O)(=O)O)c1,Carcinogenicity,2,"[0, 1]",TOX-86018;Drug_36,Drug_36
+ClCc1ccccn1,Carcinogenicity,2,"[0, 1]",TOX-16461;Drug_5,Drug_5
+NCCNc1cccc2ccccc12,Carcinogenicity,2,"[0, 1]",TOX-10090;Drug_6,Drug_6
+Nc1c(F)c(N)c(F)c(F)c1F,Carcinogenicity,2,"[0, 1]",TOX-75788;Drug_33,Drug_33
+Nc1ncn(C2OC(CO)C(O)C2O)c(=O)n1,Carcinogenicity,2,"[0, 1]",TOX-254;Drug_225,Drug_225
+O=C(O)C=Cc1ccc(O)c(O)c1,Carcinogenicity,2,"[0, 1]",TOX-86054;Drug_257,caffeic acid;Drug_257
+O=C1C(=C2Nc3ccc(S(=O)(=O)O)cc3C2=O)Nc2ccc(S(=O)(=O)O)cc21,Carcinogenicity,2,"[0, 1]",TOX-83604;Drug_42,Drug_42
+O=C1OC(CN2CCOCC2)CN1N=Cc1ccc([N+](=O)[O-])o1,Carcinogenicity,2,"[0, 1]",TOX-86150;Drug_122,LEVOFURALTADONE;Drug_122
+O=S(=O)(O)c1ccc(N=Nc2cc(S(=O)(=O)O)c3ccccc3c2O)c2ccccc12,Carcinogenicity,2,"[0, 1]",Drug_4;Drug_131,Drug_4;Drug_131
+ClC=CC[N+]12CN3CN(CN(C3)C1)C2,Developmental toxicity,2,"[0, 1]",4080-31-3;51229-78-8,N-(3-Chloroallyl)hexaminium chloride;Chloroallyl methenamine chloride
+CC(N)Cc1ccccc1,Hepatotoxicity,3,"[0, 1]",KWTSXDURSIMDCE-UHFFFAOYSA-N;LT02100;LT00870,DILIst Classification  Oral;amphetamine;dextroamphetamine
+CC(=O)O,Nephrotoxicity,4,"[0, 1]",UniTox_POTASSIUM ACETATE;UniTox_SODIUM ACETATE;UniTox_ACETIC ACID;UniTox_ZINC ACETATE,POTASSIUM ACETATE;SODIUM ACETATE;ACETIC ACID;ZINC ACETATE
+CC(C(=O)O)c1ccc(-c2ccccc2)c(F)c1,Nephrotoxicity,2,"[0, 1]",UniTox_FLURBIPROFEN;UniTox_FLURBIPROFEN SODIUM,FLURBIPROFEN;FLURBIPROFEN SODIUM
+CNC(=O)c1c(I)c(NC(C)=O)c(I)c(C(=O)O)c1I,Nephrotoxicity,2,"[0, 1]",UniTox_IOTHALAMATE MEGLUMINE;UniTox_SODIUM IOTHALAMATE I-125 INJECTION,IOTHALAMATE MEGLUMINE;SODIUM IOTHALAMATE I-125 INJECTION
+O=C(O)O,Nephrotoxicity,2,"[0, 1]",UniTox_LANTHANUM CARBONATE;UniTox_LITHIUM CARBONATE,LANTHANUM CARBONATE;LITHIUM CARBONATE
+C=C1CCC(O)CC1=CC=C1CCCC2(C)C1CCC2C(C)CCCC(C)C,Neurotoxicity,2,"[0, 1]",NEURO_188;NEURO_190,CTD + Literature;CTD + Literature | EPA NEURO
+C=CCC1=C(C)C(OC(=O)C2C(C=C(C)C)C2(C)C)CC1=O,Neurotoxicity,2,"[0, 1]",NEURO_257;NEURO_258,CTD + Literature;EPA NEURO
+CC#CC1(O)CCC2C3CCC4=CC(=O)CCC4=C3C(c3ccc(N(C)C)cc3)CC21C,Neurotoxicity,2,"[0, 1]",NEURO_318;NEURO_321,CTD + Literature;EPA NEURO
+CC(=Cc1csc(C)n1)C1CC2OC2(C)CCCC(C)C(O)C(C)C(=O)C(C)(C)C(O)CC(=O)O1,Neurotoxicity,2,"[0, 1]",NEURO_59;NEURO_331,EPA NEURO;CTD + Literature
+CC(=O)SC1CC2=CC(=O)CCC2(C)C2CCC3(C)C(CCC34CCC(=O)O4)C12,Neurotoxicity,2,"[0, 1]",NEURO_471;NEURO_473,CTD + Literature;EPA NEURO
+CC(C)C(C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1)c1ccc(Cl)cc1,Neurotoxicity,3,"[0, 1]",NEURO_635;NEURO_748;NEURO_750,CTD + Literature;EPA NEURO;EPA NEURO
+CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,Neurotoxicity,2,"[0, 1]",NEURO_928;NEURO_954,CTD + Literature;ToxCast MEA
+CC12CC(=CO)C(=O)CC1CCC1C2CCC2(C)C1CCC2(C)O,Neurotoxicity,2,"[0, 1]",NEURO_981;NEURO_3167,CTD + Literature;CTD + Literature
+CC1C(c2ccc(Cl)cc2)SC(=O)N1C(=O)NC1CCCCC1,Neurotoxicity,2,"[0, 1]",NEURO_1027;NEURO_3166,CTD + Literature;EPA NEURO
+CC1CCC2C(C)C(=O)OC3OC4(C)CCC1C32OO4,Neurotoxicity,2,"[0, 1]",NEURO_1051;NEURO_3131,CTD + Literature;CTD + Literature
+O=C(OC1Cc2c(O)cc(O)cc2OC1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1,Neurotoxicity,2,"[0, 1]",NEURO_4378;NEURO_4389,CTD + Literature;EPA NEURO
+O=C1CCC2(O)C3Cc4ccc(O)c5c4C2(CCN3CC2CC2)C1O5,Neurotoxicity,2,"[0, 1]",NEURO_4429;NEURO_4439,CTD + Literature;EPA NEURO
+CC(C(=O)O)c1cccc(Oc2ccccc2)c1,Reproductive toxicity,2,"[0, 1]",UniTox_FENOPROFEN CALCIUM;UniTox_FENOPROFEN,FENOPROFEN CALCIUM;FENOPROFEN
+CC(C)CC(NC(=O)C(Cc1c[nH]c2ccccc12)NC(=O)C(Cc1ccc(O)cc1)NC(=O)C(CO)NC(=O)C(Cc1c[nH]c2ccccc12)NC(=O)C(Cc1cnc[nH]1)NC(=O)C1CCC(=O)N1)C(=O)NC(CCCN=C(N)N)C(=O)N1CCCC1C(=O)NCC(N)=O,Reproductive toxicity,2,"[0, 1]",UniTox_TRIPTORELIN;UniTox_TRIPTORELIN PAMOATE,TRIPTORELIN;TRIPTORELIN PAMOATE
+CC(C)NCC(O)COc1cccc2ccccc12,Reproductive toxicity,2,"[0, 1]",UniTox_PROPRANOLOL HYDROCHLORIDE;UniTox_PROPRANOLOL,PROPRANOLOL HYDROCHLORIDE;PROPRANOLOL
+CCCCCCCC(=O)NC(CN1CCCC1)C(O)c1ccc2c(c1)OCCO2,Reproductive toxicity,2,"[0, 1]",UniTox_ELIGLUSTAT;UniTox_AGALSIDASE BETA,ELIGLUSTAT;AGALSIDASE BETA
+CN(C)C(=S)S,Reproductive toxicity,2,"[0, 1]",128-03-0;137-30-4,Potassium dimethyldithiocarbamate;Ziram
+CN=C1CN(O)C(c2ccccc2)=c2cc(Cl)ccc2=N1,Reproductive toxicity,2,"[0, 1]",UniTox_CHLORDIAZEPOXIDE HYDROCHLORIDE;UniTox_CHLORDIAZEPOXIDE,CHLORDIAZEPOXIDE HYDROCHLORIDE;CHLORDIAZEPOXIDE
+S=C(S)NCCNC(=S)S,Reproductive toxicity,3,"[0, 1]",12427-38-2;142-59-6;8018-01-7,Maneb;Nabam-sodium;Mancozeb

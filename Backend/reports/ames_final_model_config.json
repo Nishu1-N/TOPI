@@ -1,0 +1,76 @@
+{
+  "endpoint": "Ames bacterial mutagenicity",
+  "model_type": "Calibrated(SVM_RBF, sigmoid)",
+  "base_estimator": "SVM_RBF",
+  "base_params": {
+    "kernel": "rbf",
+    "C": 2.0,
+    "class_weight": "balanced",
+    "descriptor_scaling": true
+  },
+  "calibration_method": "sigmoid (Platt scaling via 5-fold StratifiedGroupKFold)",
+  "decision_threshold": 0.43,
+  "training_molecules": 5359,
+  "held_out_test_molecules": 1131,
+  "feature_count": 2224,
+  "candidate_comparison": [
+    {
+      "Model": "RandomForest",
+      "CV_ROC_AUC": 0.8516,
+      "CV_PR_AUC": 0.8634,
+      "Rank_Score": 0.8575
+    },
+    {
+      "Model": "ExtraTrees",
+      "CV_ROC_AUC": 0.8546,
+      "CV_PR_AUC": 0.8675,
+      "Rank_Score": 0.861
+    },
+    {
+      "Model": "XGBoost",
+      "CV_ROC_AUC": 0.8477,
+      "CV_PR_AUC": 0.8595,
+      "Rank_Score": 0.8536
+    },
+    {
+      "Model": "SVM_RBF",
+      "CV_ROC_AUC": 0.861,
+      "CV_PR_AUC": 0.8736,
+      "Rank_Score": 0.8673
+    },
+    {
+      "Model": "LogisticRegression",
+      "CV_ROC_AUC": 0.8416,
+      "CV_PR_AUC": 0.8574,
+      "Rank_Score": 0.8495
+    }
+  ],
+  "held_out_test_metrics": {
+    "endpoint": "Ames bacterial mutagenicity",
+    "selected_model": "SVM_RBF",
+    "decision_threshold": 0.43,
+    "test_molecules": 1131,
+    "negative_count": 516,
+    "positive_count": 615,
+    "accuracy": 0.8046,
+    "balanced_accuracy": 0.7977,
+    "precision": 0.788,
+    "recall": 0.8764,
+    "f1": 0.8299,
+    "roc_auc": 0.8712,
+    "average_precision": 0.8783,
+    "mcc": 0.6066,
+    "brier_score": 0.1411,
+    "confusion_matrix": [
+      [
+        371,
+        145
+      ],
+      [
+        76,
+        539
+      ]
+    ]
+  },
+  "test_data_used_for_training": false
+}

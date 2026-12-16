@@ -1,0 +1,6 @@
+Model,CV_ROC_AUC,CV_PR_AUC,Rank_Score
+RandomForest,0.8516,0.8634,0.8575
+ExtraTrees,0.8546,0.8675,0.861
+XGBoost,0.8477,0.8595,0.8536
+SVM_RBF,0.861,0.8736,0.8673
+LogisticRegression,0.8416,0.8574,0.8495
