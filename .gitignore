@@ -27,9 +27,28 @@ pnpm-debug.log*
 Backend/models/*.joblib
 Backend/models/*.pkl
 
-# Raw datasets & generated feature matrices (keep lightweight catalog)
+# Raw datasets & intermediate/legacy files (keep catalog, runtime meta, and active train/test split CSVs)
 Backend/data/*
 !Backend/data/compound_catalog.csv
+!Backend/data/merged_*_train.csv
+!Backend/data/merged_*_test.csv
+!Backend/data/merged_*_train_meta.csv
+!Backend/data/merged_*_test_meta.csv
+!Backend/data/ld50_train.csv
+!Backend/data/ld50_test.csv
+!Backend/data/ld50_train_meta.csv
+!Backend/data/ld50_test_meta.csv
+!Backend/data/noael_train.csv
+!Backend/data/noael_test.csv
+!Backend/data/noael_train_meta.csv
+!Backend/data/noael_test_meta.csv
+!Backend/data/skin_corrosion_train.csv
+!Backend/data/skin_corrosion_test.csv
+!Backend/data/skin_corrosion_train_meta.csv
+!Backend/data/skin_corrosion_test_meta.csv
+!Backend/data/skin_corrosion_ghs_raw.xlsx
+!Backend/data/ames_feature_matrix.csv
+!Backend/data/ames_genotoxicity_final.csv
 
 # Local tool / IDE / OS files
 .qodo/
